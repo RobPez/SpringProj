@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="
+         http://www.springframework.org/schema/beans
+         https://www.springframework.org/schema/beans/spring-beans.xsd">        
+    <bean id="alien" class="com.pezzy.SpringProj.Alien" scope="singleton">
+    	<constructor-arg ref="lap"></constructor-arg>
+    	<constructor-arg value="66"></constructor-arg>
+    	
+    	<!--<property name="age" value="33"></property> -->
+    </bean>
+    <bean id="lap" class="com.pezzy.SpringProj.Laptop"/>
+    
+</beans>
